@@ -1,0 +1,8 @@
+{
+  "name": "GHOST SYSTEM AR",
+  "description": "Tactical AR HUD with AI integration and computer vision.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
